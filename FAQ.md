@@ -2,7 +2,7 @@
 
 <hr>
 
-<strong>Q1.</strong>When I'm using VMWare (Fusion, Workstation) I cannot get the 3D visualizer to work. How do I fix that?
+<strong>Q1.</strong> When I'm using VMWare (Fusion, Workstation) I cannot get the 3D visualizer to work. How do I fix that?
 
 <strong>A1.</strong>Symptom: the simulation runs and the visualization window appears, but no objects are actually drawn. This appeared to be due to display drivers and/or non support of hardware-accelerated rendering.To address this, go to <i>Virtual Machine Settings</i>, and check the <i>Accelerate 3D Graphics</i> box under Display settings; now the simulations draw properly.
 <hr>
