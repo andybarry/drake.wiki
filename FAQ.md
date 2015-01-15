@@ -73,6 +73,6 @@ http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.ht
 <hr>
 <strongQ9.</strong> What is Drake's default coordinate system?
 
-<strong>A9.</strong> X-forward, Y-left, Z-up: 
-![Drake coordinate system | height = 30px](https://raw.githubusercontent.com/andybarry/drake/master/doc/drake-coordinate-system.png)
+<strong>A9.</strong> X-forward, Y-left, Z-up: <br>
+<img src="https://raw.githubusercontent.com/andybarry/drake/master/doc/drake-coordinate-system.png" align="left" height="300" width="541" >
 
