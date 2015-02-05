@@ -71,7 +71,7 @@ http://techtidings.blogspot.com/2012/01/problem-with-libglso-on-64-bit-ubuntu.ht
 <strong>A8.</strong> Make sure you've installed the xcode command line tools with `xcode-select --install`, then `rm bot2-vis/pod-build` and run `make` again.
 
 <hr>
-<strongQ9.</strong> What is Drake's default coordinate system?
+<strong>Q9.</strong> What is Drake's default coordinate system?
 
 <strong>A9.</strong> X-forward, Y-left, Z-up: <br>
 <img src="https://raw.githubusercontent.com/andybarry/drake/master/doc/drake-coordinate-system.png" align="left" height="300" width="541" >
